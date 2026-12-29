@@ -1,0 +1,59 @@
+{
+  "configVersion": "v3",
+  "app": {
+    "appId": 100201,
+    "appName": "zepp-muse-voice",
+    "appType": "app",
+    "version": {
+      "code": 5,
+      "name": "0.4.0"
+    },
+    "description": "Push-to-Talk Muse voice client for Amazfit Balance",
+    "icon": "icon.png",
+    "vender": "local"
+  },
+  "runtime": {
+    "apiVersion": {
+      "compatible": "3.0.0",
+      "target": "3.7.0",
+      "minVersion": "3.0.0"
+    }
+  },
+  "defaultLanguage": "ja-JP",
+  "permissions": [
+    "device:os.local_storage",
+    "device:os.mic"
+  ],
+  "targets": {
+    "amazfit-balance": {
+      "module": {
+        "page": {
+          "pages": [
+            "page/index"
+          ]
+        },
+        "app-side": {
+          "path": "app-side/index"
+        },
+        "setting": {
+          "path": "setting/index"
+        }
+      },
+      "platforms": [
+        {
+          "name": "b1",
+          "deviceSource": 8519936
+        },
+        {
+          "name": "b2",
+          "deviceSource": 8519937
+        },
+        {
+          "name": "b3",
+          "deviceSource": 8519939
+        }
+      ],
+      "designWidth": 480
+    }
+  }
+}

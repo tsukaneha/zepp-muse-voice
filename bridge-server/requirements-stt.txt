@@ -1,0 +1,8 @@
+faster-whisper>=1.1.0
+ctranslate2>=4.5.0
+
+# Native Linux / WSL2 GPU note (CUDA 12 + cuDNN 9 required by CTranslate2 >= 4.5):
+# If system CUDA/cuDNN libraries are not installed globally, install the wheels in your venv:
+#   pip install nvidia-cublas-cu12 "nvidia-cudnn-cu12==9.*"
+# Then export LD_LIBRARY_PATH before launching uvicorn or scripts/verify_stt_gpu.py, e.g.:
+#   export LD_LIBRARY_PATH="$(python3 -c 'import nvidia.cublas.lib, nvidia.cudnn.lib; print(nvidia.cublas.lib.__path__[0] + ":" + nvidia.cudnn.lib.__path__[0])'):${LD_LIBRARY_PATH:-}"

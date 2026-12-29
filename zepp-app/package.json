@@ -1,0 +1,10 @@
+{
+  "name": "zepp-muse-voice",
+  "version": "0.4.0",
+  "private": true,
+  "license": "MIT",
+  "description": "Zepp OS Push-to-Talk Muse voice client for Amazfit Balance",
+  "dependencies": {
+    "@zeppos/zml": "0.0.43"
+  }
+}
